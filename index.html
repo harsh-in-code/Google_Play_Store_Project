@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Project overview and live embedded dashboards for the main Google Play Store analysis and internship assignment.">
+  <meta name="description" content="Google Play Store analytics project overview with direct links to the main and internship dashboards.">
   <title>Google Play Store Analytics Project</title>
   <style>
     :root {
@@ -35,21 +35,12 @@
       color: #dce8f0;
     }
 
-    nav {
+    .dashboard-links {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
       gap: 0.75rem;
-      padding: 1rem;
-      background: #fff;
-      border-bottom: 1px solid #dce3e9;
-    }
-
-    nav a {
-      padding: 0.65rem 0.9rem;
-      border-radius: 0.4rem;
-      color: #176b87;
-      font-weight: 700;
+      margin-top: 1.5rem;
     }
 
     .content {
@@ -99,33 +90,9 @@
       text-decoration: underline;
     }
 
-    .dashboard {
-      margin-top: 2rem;
-      scroll-margin-top: 1rem;
-    }
-
-    .dashboard-heading {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 1rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .dashboard-heading h2 {
-      margin: 0;
-      color: #183b56;
-    }
-
-    .dashboard-frame {
-      display: block;
-      width: 100%;
-      height: min(82vh, 1100px);
-      min-height: 700px;
-      border: 1px solid #dce3e9;
-      border-radius: 0.5rem;
+    a.button.secondary {
       background: #fff;
+      color: #183b56;
     }
 
     footer {
@@ -139,49 +106,32 @@
 <body>
   <header>
     <h1>Google Play Store Analytics Project</h1>
-    <p>One place to explore the main project and the separate internship assignment, with both interactive dashboards embedded below.</p>
+    <p>Explore the original analysis and the separate internship assignment. Choose a dashboard below.</p>
+    <div class="dashboard-links">
+      <a class="button" href="https://hhdmotivation.github.io/Google_Play_Store_Project/Main_Project/outputs/dashboard.html" target="_blank" rel="noopener">Open Main Project Dashboard</a>
+      <a class="button secondary" href="https://hhdmotivation.github.io/Google_Play_Store_Project/Internship_Assignment/html_outputs/Internship_Dashboard.html" target="_blank" rel="noopener">Open Internship Dashboard</a>
+    </div>
   </header>
-  <nav aria-label="Page sections">
-    <a href="#overview">Project overview</a>
-    <a href="#main-project">Main Project dashboard</a>
-    <a href="#internship">Internship dashboard</a>
-  </nav>
   <main class="content">
     <section id="overview">
       <h2>Project Overview</h2>
       <p class="intro">This project uses Google Play Store app and user-review data to explore app ratings, categories, installs, revenue, updates, and sentiment. It brings together data exploration, data-quality checks, cleaning, NLP review analysis, and interactive visualizations.</p>
       <div class="overview">
-    <article>
-      <h2>Main Project</h2>
-      <p>The original analysis, including app performance, revenue, updates, and review sentiment.</p>
-      <a class="button" href="#main-project">View Main Project</a>
-    </article>
-    <article>
-      <h2>Internship Assignment</h2>
-      <p>A separate assignment containing six interactive charts and its own combined dashboard.</p>
-      <a class="button" href="#internship">View Internship Assignment</a>
-    </article>
+        <article>
+          <h2>Main Project</h2>
+          <p>The original analysis, including app performance, revenue, updates, and user-review sentiment.</p>
+        </article>
+        <article>
+          <h2>Internship Assignment</h2>
+          <p>A separate assignment with six interactive charts and its own combined dashboard.</p>
+        </article>
       </div>
       <h3>Data and limitations</h3>
-      <p class="intro">The analyses use the project’s raw and cleaned app and review datasets. The source data does not include app release dates or a Country field; update-date analysis uses the available “Last Updated” field. See the project README files for setup instructions, dataset details, and the complete notebook workflow.</p>
-    </section>
-    <section class="dashboard" id="main-project">
-      <div class="dashboard-heading">
-        <h2>Main Project Dashboard</h2>
-        <a class="button" href="Main_Project/outputs/dashboard.html" target="_blank" rel="noopener">Open dashboard separately</a>
-      </div>
-      <iframe class="dashboard-frame" src="Main_Project/outputs/dashboard.html" title="Main Google Play Store project dashboard" loading="lazy"></iframe>
-    </section>
-    <section class="dashboard" id="internship">
-      <div class="dashboard-heading">
-        <h2>Internship Assignment Dashboard</h2>
-        <a class="button" href="Internship_Assignment/html_outputs/Internship_Dashboard.html" target="_blank" rel="noopener">Open dashboard separately</a>
-      </div>
-      <iframe class="dashboard-frame" src="Internship_Assignment/html_outputs/Internship_Dashboard.html" title="Google Play Store internship assignment dashboard" loading="lazy"></iframe>
+      <p class="intro">The analyses use the project's raw and cleaned app and review datasets. The source data does not include app release dates or a Country field, so update-date analysis uses the available “Last Updated” field. Read the README files for dataset details and the full analysis workflow.</p>
     </section>
   </main>
   <footer>
-    Both dashboards are included on this page and remain available as separate pages.
+    The dashboards are separate analyses. Use the buttons above to open either one.
   </footer>
 </body>
 </html>
