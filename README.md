@@ -1,5 +1,7 @@
 # Google Play Store Data Analytics Project
 
+**Live project page:** [View the overview and both dashboards](https://hhdmotivation.github.io/Google_Play_Store_Project/)
+
 ## Project Overview
 
 This project analyzes Google Play Store app data to understand app ratings, size, category, app type, installs, updates, revenue, and user sentiment. It combines exploratory data analysis, data cleaning, NLP-based review analysis, and interactive visualizations.
