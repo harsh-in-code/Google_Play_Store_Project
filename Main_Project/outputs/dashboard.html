@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play Store Dashboard</title>
+  <style>
+    body { margin: 0; background: #f4f6f8; color: #252a31; font: 16px Arial, sans-serif; }
+    header { padding: 28px 5%; background: #183b56; color: white; }
+    header h1 { margin: 0 0 8px; font-size: 28px; }
+    header p { margin: 0; color: #d7e1e8; }
+    main { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 18px; max-width: 1200px; margin: 24px auto; padding: 0 18px; }
+    .card { min-width: 0; background: white; border: 1px solid #dfe4e8; border-radius: 8px; }
+    .card h2 { margin: 0; padding: 16px 18px 0; font-size: 18px; }
+    .chart { height: 340px; }
+    footer { padding: 0 5% 24px; color: #66717b; font-size: 13px; }
+    @media (max-width: 480px) { main { grid-template-columns: 1fr; padding: 0 12px; } .chart { height: 300px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Google Play Store Dashboard</h1>
+    <p>App categories, ratings, installs, updates, revenue estimates, and review sentiment.</p>
+  </header>
+  <main>
+    <section class="card"><h2>Review sentiment</h2><div class="chart" id="b1ea3267-29d3-4f5f-9615-2602a8ba7ada"></div></section>
+    <section class="card"><h2>Apps by category</h2><div class="chart" id="a8506636-44ca-4199-af35-5c952f6c03a1"></div></section>
+    <section class="card"><h2>App rating distribution</h2><div class="chart" id="378fe386-0968-434b-a258-10d69d77d458"></div></section>
+    <section class="card"><h2>Free and paid apps</h2><div class="chart" id="669ded6f-f739-4c4d-a0b9-55e8ce5efd85"></div></section>
+    <section class="card"><h2>Review sentiment mix</h2><div class="chart" id="3d71ed0b-00af-46ed-b24a-82b652251a34"></div></section>
+    <section class="card"><h2>Installs distribution</h2><div class="chart" id="9b51f6cb-e6e0-4ec8-93a7-4185abe9fb7d"></div></section>
+    <section class="card"><h2>Apps updated by year</h2><div class="chart" id="3bc2789e-3587-47fd-806c-b3ff6f455184"></div></section>
+    <section class="card"><h2>Estimated revenue by category</h2><div class="chart" id="558642d1-a1fc-433b-96ca-3f6babac35dc"></div></section>
+    <section class="card"><h2>Top app genres</h2><div class="chart" id="038b33bf-7ba3-48db-9230-122cc4d49746"></div></section>
+    <section class="card"><h2>Update date and rating</h2><div class="chart" id="39da0ee2-a2c7-41a4-9d57-54dd3f3a56ec"></div></section>
+  </main>
+  <footer>Revenue is estimated from app price multiplied by install count; it is not actual publisher revenue.</footer>
+  <script src="plotly.min.js"></script>
+  <script src="dashboard-charts.js"></script>
+</body>
+</html>
