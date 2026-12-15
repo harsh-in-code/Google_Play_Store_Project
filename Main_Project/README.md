@@ -33,6 +33,7 @@ Open `outputs/dashboard.html` in a browser for the main interactive dashboard.
 ## Outputs
 
 - App category, app-type, installs, rating, revenue, update, and sentiment visualizations
+- Install distribution grouped into readable powers-of-ten ranges, including zero-install apps
 - Interactive dashboard HTML
 - Cleaned datasets used by downstream analysis
 - NLP sentiment-analysis results
