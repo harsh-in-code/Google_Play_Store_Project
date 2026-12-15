@@ -1,54 +1,43 @@
 # Simple Main Project
 
-This is a compact, separate version of the Google Play Store main project. It uses one Python script and two cleaned CSV files to create one interactive dashboard with seven charts.
+This folder contains a short, step-by-step Jupyter workflow for analyzing the Play Store app and review data. It uses four notebooks and displays charts inside Jupyter; it does not generate HTML dashboards.
 
-## Folder contents
+## Folder structure
 
 ```text
 Main_Project_Simple/
-|-- dashboard.py
-|-- README.md
-|-- requirements.txt
+|-- notebooks/
+|   |-- 01_data_exploration.ipynb
+|   |-- 02_data_cleaning.ipynb
+|   |-- 03_combine_datasets.ipynb
+|   `-- 04_visualizations.ipynb
 |-- data/
-|   |-- Play_Store_Data_Cleaned.csv
-|   `-- Play_Store_Sentiment_Analysis.csv
-`-- dashboard.html       created when the script runs
+|   |-- raw/
+|   |   |-- Play Store Data.csv
+|   |   `-- User Reviews.csv
+|   `-- processed/       created by the cleaning notebooks
+|-- requirements.txt
+`-- README.md
 ```
 
-## Charts
+## Run the notebooks in order
 
-1. Top app categories
-2. App rating distribution
-3. App install distribution, grouped into ranges
-4. Free and Paid app counts
-5. Apps updated by year
-6. User review sentiment
-7. Average rating by category, for categories with at least 20 apps
-
-The dashboard uses the data included in `data/`. The source CSV files are not changed.
-
-## Run it
-
-Python 3.10 or newer is recommended.
-
-1. Open a terminal in `Main_Project_Simple`.
-2. Install the two required libraries:
+Use Python 3.10 or newer. From a terminal opened in `Main_Project_Simple`, run:
 
 ```powershell
 py -m pip install -r requirements.txt
+py -m jupyter notebook
 ```
 
-3. Generate the dashboard:
+Open the `notebooks` folder, then run each notebook from top to bottom:
 
-```powershell
-py dashboard.py
-```
+1. `01_data_exploration.ipynb` — inspect both source datasets, missing values, and duplicates.
+2. `02_data_cleaning.ipynb` — clean app and review data separately. The original CSVs remain unchanged. Cleaned CSVs are saved to `data/processed/`.
+3. `03_combine_datasets.ipynb` — join the cleaned reviews to app information and save `Play_Store_Reviews_Combined.csv`.
+4. `04_visualizations.ipynb` — create seven inline charts using the cleaned and combined data.
 
-4. Open `dashboard.html` in a browser. An internet connection is needed to load Plotly's chart library.
+The notebooks also work when opened in VS Code. Select a Python kernel with the packages in `requirements.txt`.
 
-## Data notes
+## Charts
 
-- The install chart uses logarithmic ranges and includes apps with zero installs.
-- Each chart excludes only rows that are missing values needed for that chart.
-- The sentiment chart summarizes labels in the included sentiment dataset.
-- These charts describe the available dataset; they do not prove cause and effect.
+The visualization notebook covers app categories, ratings, install ranges, free versus paid apps, update years, review sentiment, and average rating by category.
