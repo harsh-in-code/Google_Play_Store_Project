@@ -1,6 +1,8 @@
 # Google Play Store Data Analytics Project
 
-**Live project page:** [View the overview and both dashboards](https://hhdmotivation.github.io/Google_Play_Store_Project/)
+**Live project page:** [View the overview and both dashboards](https://harsh-in-code.github.io/Google_Play_Store_Project/)
+
+**Project report:** [Read the full project report](./PROJECT_REPORT.md)
 
 ## Project Overview
 
